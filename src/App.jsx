@@ -9,6 +9,7 @@ import AppHeader from './cmps/AppHeader';
 import AppFooter from './cmps/AppFooter';
 import MainApp from './pages/MainApp';
 import Cta from './cmps/Cta';
+import { ModalProvider } from './context/ModalContext';
 
 function App() {
   const [open, setOpen] = useState(false);
@@ -22,6 +23,7 @@ function App() {
 
   return (
     <ThemeProvider theme={theme}>
+       <ModalProvider>
       <AppHeader onClick={toggleAbout} />
    
       <div className="mobile-menu" ref={node}>
@@ -31,6 +33,7 @@ function App() {
       <MainApp />
       <Cta onClick={toggleAbout} isAboutOpen={isAboutOpen}  />
       <AppFooter />
+      </ModalProvider>
     </ThemeProvider>
   );
 }
