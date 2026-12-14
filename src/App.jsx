@@ -10,20 +10,11 @@ import AppFooter from './cmps/AppFooter';
 import MainApp from './pages/MainApp';
 import Cta from './cmps/Cta';
 
-// const toggleAbout = () => {
-//   setIsAboutOpen((prev) => !prev);
-// };
-
-// const openAbout = () => {
-//   setIsAboutOpen(true);
-// };
 function App() {
   const [open, setOpen] = useState(false);
   const [isAboutOpen,setIsAboutOpen]=useState(false); 
   const node = useRef();
 
-
-  
   useOnOutsideClick(node, () => setOpen(false));
   const toggleAbout = () => {
   setIsAboutOpen((prev) => !prev);};
