@@ -1,0 +1,32 @@
+
+.btn {
+    outline: none;
+    font-family: Spartan-SemiBold;
+    background-color: $clr5;
+    color:$clr1;
+    font-size: 1rem;
+    text-transform: uppercase;
+    margin: 0;
+    border: 2px solid $clr1;
+    overflow: hidden;
+    cursor: pointer;
+    padding: 1rem;
+    a{
+        color:$clr1; 
+    }
+
+ 
+}
+
+.header-button {
+    background-color: transparent;
+    cursor: pointer;
+    color:$clr1; 
+    border: 1px solid $clr1;
+    &:hover{
+        color:$clr3;
+        background-color: $clr1;
+    }
+}
+
+
