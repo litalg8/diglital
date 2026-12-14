@@ -1,22 +1,28 @@
 
-import { createContext, useContext, useState } from 'react';
+import { createContext, useContext, useCallback, useState } from 'react';
+import Modal from '../cmps/Modal/Modal';
 
 const ModalContext = createContext(null);
 
 export function ModalProvider({ children }) {
   const [modalContent, setModalContent] = useState(null);
 
-  const openModal = (content) => {
+  const openModal = useCallback((content) => {
     setModalContent(content);
-  };
+  }, []);
 
-  const closeModal = () => {
+  const closeModal = useCallback(() => {
     setModalContent(null);
-  };
+  }, []);
 
   return (
-    <ModalContext.Provider value={{ openModal, closeModal, modalContent }}>
+    <ModalContext.Provider value={{ openModal, closeModal }}>
       {children}
+
+      <Modal
+        modalContent={modalContent}
+        closeModal={closeModal}
+      />
     </ModalContext.Provider>
   );
 }
