@@ -25,7 +25,6 @@ function App() {
     <ThemeProvider theme={theme}>
        <ModalProvider>
       <AppHeader onClick={toggleAbout} />
-   
       <div className="mobile-menu" ref={node}>
         <Menu open={open} setOpen={setOpen} onClick={openAbout} isAboutOpen={isAboutOpen} />
         <Burger open={open} setOpen={setOpen} />
