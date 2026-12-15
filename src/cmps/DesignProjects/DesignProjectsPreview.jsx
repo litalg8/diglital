@@ -1,36 +1,22 @@
 import ProjectModalContent from '../Modal/ProjectModalContent';
 import { useModalContext } from '../../context/ModalContext';
 
-// function DesignProjectsPreview({ designProject }) {
-//       const { openModal } = useModalContext();
-//     // const { isShowing, toggle } = useModal();
-//     const { title, desc, thumbnail } = designProject;
-//     return (
-//         <>
-
-//             <li className="design-project" onClick={toggle} >
-//                 <div className="card justify-center align-center flex column">
-//                     <img loading="lazy" src={thumbnail}  alt={desc ? `${title} - ${desc}` : title}/>
-//                 </div>
-//             </li>
-//             {isShowing && (<Modal isShowing={isShowing} hide={toggle} designProject={designProject} />)}
-
-//    </> )
-
-// }
-// export default DesignProjectsPreview;
 function DesignProjectsPreview({ designProject }) {
   const { openModal } = useModalContext();
-  const { title, desc, thumbnail } = designProject;
+  const { title, desc, image } = designProject;
 
-  const handleClick = () => {
+    const handleClick = () => {
     openModal(
       <ProjectModalContent designProject={designProject} />
     );
-  };
+    };
+    const previewImage = image.replace(
+      '/upload/',
+    '/upload/c_limit,w_600,q_auto/'
+    );
 
   return (
-    <li className="design-project">
+    <li className="project-card">
       <button
         type="button"
         className="card justify-center align-center flex column"
@@ -39,7 +25,7 @@ function DesignProjectsPreview({ designProject }) {
       >
         <img
           loading="lazy"
-          src={thumbnail}
+          src={previewImage}
           alt={desc ? `${title} - ${desc}` : title}
         />
       </button>

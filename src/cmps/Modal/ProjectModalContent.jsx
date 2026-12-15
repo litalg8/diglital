@@ -1,23 +1,14 @@
 
 function ProjectModalContent({ designProject }) {
-  const { title, desc, thumbnail, fullSize } = designProject;
+  const { title, desc, image} = designProject;
 
   return (
     <div className="modal modal-mobile project-modal-content">
-      <div className="img_for_desktop">
         <img
-          src={fullSize}
+          src={image}
           alt={desc ? `${title} - ${desc}` : title}
         />
       </div>
-
-      <div className="img_for_mobile">
-        <img
-          src={thumbnail}
-          alt={desc ? `${title} - ${desc}` : title}
-        />
-      </div>
-    </div>
   );
 }
 
