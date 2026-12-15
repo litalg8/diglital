@@ -87,6 +87,11 @@ li {
     color: $clr5;
     font-size: 48px;
     margin-right: 0.5rem;
+
+        @include for-mobile-layout {
+        font-size: 38px;
+        white-space: nowrap;
+    }
 }
 button{
     border:none;
