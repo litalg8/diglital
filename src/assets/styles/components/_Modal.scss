@@ -1,17 +1,14 @@
 .modal-overlay {
+
     position: fixed;
     inset: 0;
     z-index: 1040;
     background-color: rgba(19, 19, 19, 0.431);
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
     .modal-dialog {
     position: relative;
     z-index: 1050;
-    max-width: calc(100vw - 2rem);
+    width: min(90vw, 1080px);
     max-height: calc(100vh - 2rem);
     outline: 0;
     overflow: auto;
@@ -19,22 +16,23 @@
 }
 
 
-
 .modal {
     background-color: transparent;
-    padding: 2rem;
-    max-width: 500px;
+    padding:0;
+    width: 100%;
+    max-width: none;
     margin: 0 auto;
 }
 
 .project-modal-content {
+
     img {
         display: block;
-        max-width: 100%;
         max-height: calc(100vh - 4rem);
-        width: auto;
+        width: 100%;
         height: auto;
         object-fit: contain;
+        width: 100%;
     }
 }
 
@@ -43,15 +41,9 @@
     top: 1.25rem;
     right: 1.25rem;
     z-index: 10;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
     width: 48px;
     height: 48px;
     padding: 0;
-
     border: none;
     background: transparent;
     color: $clr5;
@@ -59,7 +51,6 @@
     font-size: 2.75rem;
     line-height: 1;
     cursor: pointer;
-
     transition: transform 0.2s ease, opacity 0.2s ease;
 
     &:hover {

@@ -59,7 +59,7 @@ function Modal({ modalContent, closeModal }) {
     <div className="modal-overlay" onClick={closeModal}>
       <div
         ref={modalRef}
-        className="modal-dialog"
+        className="modal-dialog flex justify-center align-center"
         role="dialog"
         aria-modal="true"
         aria-label="Dialog"
@@ -69,7 +69,7 @@ function Modal({ modalContent, closeModal }) {
       >
         <button
           type="button"
-          className="close-modal-btn"
+          className="close-modal-btn flex align-center justify-center"
           aria-label="Close dialog"
           onClick={closeModal}
         >
