@@ -1,4 +1,3 @@
-import React from 'react';
 import { bool, func } from 'prop-types'; 
 import styled from 'styled-components';
 
@@ -13,9 +12,9 @@ const Burger = ({open, setOpen}) => {
 }
 
 const StyledBurger = styled.button`
-  position: absolute;
-  top: 4.5%;
-  right: 2rem;
+position: relative;
+top: auto;
+right: auto;
   display: flex;
   flex-direction: column;
   justify-content: space-around;
