@@ -39,9 +39,9 @@ export const PROJECTS = [
         },
         {
         id: 6,
-        title: 'G Rishon',
-        desc: 'digital design for facebook',
-        image:'https://res.cloudinary.com/dk67dcp9c/image/upload/v1637689737/portfolio/Thumbnail/4-4.png',
-        category: 'graphic-design',
+        title: 'shopping-il',
+        desc: 'shopping-il sale ad for facebook',
+        image:'https://res.cloudinary.com/dk67dcp9c/image/upload/v1797014368/Zap_Shopping_IL_Post_z7dkkd.png',
+        category: 'social-media',
         },
 ];

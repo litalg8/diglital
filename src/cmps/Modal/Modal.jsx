@@ -56,10 +56,10 @@ function Modal({ modalContent, closeModal }) {
   if (!modalContent) return null;
 
   return createPortal(
-    <div className="modal-overlay" onClick={closeModal}>
+    <div className="modal-overlay flex justify-center align-center" onClick={closeModal}>
       <div
         ref={modalRef}
-        className="modal-dialog flex justify-center align-center"
+        className="modal-dialog "
         role="dialog"
         aria-modal="true"
         aria-label="Dialog"
