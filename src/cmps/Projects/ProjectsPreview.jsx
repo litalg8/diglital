@@ -1,13 +1,13 @@
 import ProjectModalContent from '../Modal/ProjectModalContent';
 import { useModalContext } from '../../context/ModalContext';
 
-function DesignProjectsPreview({ designProject }) {
+function ProjectsPreview({ project }) {
   const { openModal } = useModalContext();
-  const { title, desc, image } = designProject;
+  const { title, desc, image } = project;
 
     const handleClick = () => {
     openModal(
-      <ProjectModalContent designProject={designProject} />
+      <ProjectModalContent project={project} />
     );
     };
     const previewImage = image.replace(
@@ -33,4 +33,4 @@ function DesignProjectsPreview({ designProject }) {
   );
 }
 
-export default DesignProjectsPreview;
+export default ProjectsPreview;

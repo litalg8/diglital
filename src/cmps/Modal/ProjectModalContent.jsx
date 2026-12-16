@@ -1,6 +1,6 @@
 
-function ProjectModalContent({ designProject }) {
-  const { title, desc, image} = designProject;
+function ProjectModalContent({ project }) {
+  const { title, desc, image} = project;
 
   return (
     <div className="modal modal-mobile project-modal-content">

@@ -1,11 +1,11 @@
 
-import DesignProjectsList from '../cmps/DesignProjects/DesignProjectsList';
-import { DESIGN_PROJECTS } from '../data/designProjects';
+import ProjectsList from '../cmps/Projects/ProjectsList';
+import { PROJECTS } from '../data/projects';
 
 function MainApp() {
   return (
     <main className="main-app">
-      <DesignProjectsList designProjects={DESIGN_PROJECTS} />
+      <ProjectsList projects={PROJECTS} />
     </main>
   );
 }

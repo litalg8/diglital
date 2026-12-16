@@ -1,4 +1,4 @@
-export const DESIGN_PROJECTS = [
+export const PROJECTS = [
         {
         id: 1,
         title: 'Perfume Gif',

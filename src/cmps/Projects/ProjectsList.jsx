@@ -1,15 +1,15 @@
-import DesignProjectsPreview from './DesignProjectsPreview'
+import ProjectsPreview from './ProjectsPreview'
 
 
-function DesignProjectsList({ designProjects =[]}) {
+function ProjectsList({ projects =[]}) {
     return ( 
             <section className="design-projects">
                 <div className="projects flex column padding align-center">
                  <h2>Projects</h2>
                  </div>
                 <ul className="project-grid flex container">
-                {designProjects.map(designProject =>
-                    <DesignProjectsPreview designProject={designProject} key={designProject.id} />
+                {projects.map(project =>
+                    <ProjectsPreview project={project} key={project.id} />
                 )}
             </ul>
             </section>
@@ -17,4 +17,4 @@ function DesignProjectsList({ designProjects =[]}) {
 }
 
 
-export default DesignProjectsList;
+export default ProjectsList;
