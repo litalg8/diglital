@@ -1,6 +1,6 @@
 export const theme = {
-    primaryDark: '#1f1f1f',
-    primaryLight: '#ffffff',
-    primaryHover: '#6cefd7;',
+    primaryDark: '#2F243A',
+    primaryLight: '#E8EDED ',
+    primaryHover: '#FAC9B8',
     mobile: '576px',
 }
