@@ -19,9 +19,13 @@ function AppFooter() {
         <div className="footer-links flex column">
           <a className="cv-link" href={Resume} download="LitalGottlieb_CV"> Download my cv {'>'} </a>
            <ul className="social-list flex align-center">
-                              {SOCIALMEDIA.map(({ id, icon, link }) => (
-              <li key={id} className={icon}><a href={link}></a></li>
-          ))}
+              {SOCIALMEDIA.map(({ id, icon, link }) => (
+                <li key={id} className="flex">
+                  <a href={link} target="_blank" rel="noopener noreferrer"className="flex align-center justify-center">
+                  <div className={icon}></div>
+                  </a>
+                </li>
+              ))}
            </ul>
         </div>
       </nav>

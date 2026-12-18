@@ -4,11 +4,12 @@
         min-height: auto;
 
         h1 {
-            margin: 0;
-            font-size: 30px;
+        margin: 0;
+        font-size: 30px;
         }
     }
 }
+
 
 .header-container {
     
@@ -18,11 +19,7 @@
     }
 
     .main-nav {
-        position: sticky;
-        top: 0;
-        left: 0;
-        width: 100%;
-        z-index: 100;
+
         padding:1rem 0rem 1rem 0rem;
 
         @include for-mobile-layout {
@@ -44,75 +41,6 @@
             @include for-mobile-layout {
                 display: none;
             }
-        }
-    }
-
-
-    .hero-container {
-        
-        .hero-ll-svg {
-            margin-left:auto;
-            max-width: 72%;
-
-            @include for-mobile-layout {
-            display: none;
-            }
-        }
-    @include for-mobile-layout {
-           position: relative;
-        flex-direction: column;
-        align-items: center;
-        
-    }
-        
-    }
-
-    .welcome-text {
-       
-        max-width: 40%;
-        flex:0 0 40%; 
-        min-width: 0;
-
-        @include for-mobile-layout {
-            position: relative;
-            z-index: 1;
-            align-items: center;
-            text-align: center;
-        }
-
-        h1:first-child {
-            margin-top: 1em;
-            letter-spacing: 0.2rem;
-
-            @include for-mobile-layout {
-                margin-top: 0.5em;
-            }
-        }
-        li:nth-child(2) {
-                @include for-mobile-layout {
-                margin-top: 1.25em;
-                }
-        }
-
-        li:nth-child(3) {
-            margin-top: 2rem;
-            line-height: 1; 
-             @include for-mobile-layout {
-            padding-bottom: 1rem;
-             }
-            h2 {
-                display: inline-block;
-                color: $clr5;
-                background-color: $clr1;
-                padding: 1rem;
-                white-space: nowrap;
-
-                @include for-mobile-layout {
-                padding: 0.7rem;
-                font-size: 1.2rem;
-                }
-            }
-
         }
     }
 }

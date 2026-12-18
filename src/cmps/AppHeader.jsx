@@ -20,8 +20,8 @@ function AppHeader ({ onClick, onMobileAboutClick }) {
   };
     return (
         <header className="app-header flex column">
-            <div className="header-container container row">
-                <nav className="main-nav flex justify-space align-center">
+            <div className="header-container container margin align-center">
+                <nav className="main-nav flex  justify-space ">
                     <Logo onClick={scrollToTop} />
 
                     <ul className="route-nav">
@@ -45,7 +45,10 @@ function AppHeader ({ onClick, onMobileAboutClick }) {
                         />
                     </div>
                 </nav>
-                <div className="hero-container flex justify-space " >
+            </div>
+
+
+                <div className="hero-container container flex justify-space " >
                     <ul className="welcome-text flex column flex-start  ">
                     <li> <h1>Welcome!</h1></li>
                     <li> <h1><span className="bella">I'm Lital</span></h1></li>
@@ -62,12 +65,12 @@ function AppHeader ({ onClick, onMobileAboutClick }) {
                         .typeString('Digital Designer')
                         .start();
                      }}
-                />
+                    />
                     </h2></li>
-                </ul>
+                 </ul>
                    <img src={heroGraphic} alt="" className="hero-ll-svg flex-end" aria-hidden="true" />
-                   </div>
-            </div>
+                </div>
+           
         </header>
     )
 }
